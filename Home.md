@@ -1,5 +1,5 @@
 # Vývoj platov v ČR a inde
 
-Vývojári:
+Vývojári:  
 **Marek Jonis** a **Jerguš Fašánek** - návrh webu  
 **Richard Kalinec** a **Peter Dúcky** - získavanie a spracovanie dát
