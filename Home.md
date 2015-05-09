@@ -4,4 +4,4 @@ Vývojári:
 **Marek Jonis** a **Jerguš Fašánek** - návrh webu  
 **Richard Kalinec** a **Peter Dúcky** - získavanie a spracovanie dát
 
-Ako použitý programovací jazyk predbežne zvažujeme Javu alebo C#.
+Projekt bude naprogramovaný v Jave s použitím jej technológií pre prácu s XML.
