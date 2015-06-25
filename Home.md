@@ -27,5 +27,6 @@ Jednoduchy program ktory nacita data z databaze/xml suboru a spracuje ich podla 
 [Podrobnosti](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/wiki/Nacitavanie-dat-z-databaze-a-vykreslovanie-grafu-tabulky)
 
 _Hlavná stránka_
-daco
+daco  
+
 [Podrobnosti](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/wiki/Hlavn%C3%A1-str%C3%A1nka)  
