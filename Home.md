@@ -23,6 +23,7 @@ Program, ktorý načítava dáta zo zdrojových súborov z Eurostatu alebo ČSÚ
 [Podrobnosti](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/wiki/ProcessingAndStorage)
 
 _Načítavanie dát z databázy a vykresľovanie obrázkov_  
-
+Jednoduchy program ktory nacita data z databaze/xml suboru a spracuje ich podla zadanych filtrov na webe. Nasledne dane data vezme a vytvori z nich tabulku/graf.  
+[Podrobnosti](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/wiki/Nacitavanie-dat-z-databaze-a-vykreslovanie-grafu-tabulky)
 
 _Hlavná stránka_  
