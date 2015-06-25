@@ -1,0 +1,1 @@
+# Spracovanie dát zo zdrojových súborov a ich uloženie do databázy
