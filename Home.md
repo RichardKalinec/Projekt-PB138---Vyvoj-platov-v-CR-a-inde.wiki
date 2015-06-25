@@ -15,7 +15,7 @@ _Správa zdrojových súborov_
 
 
 _Vytvorenie databázy alebo premazanie existujúcej_
-
+Primitívny program, ktorý vytvorí databázu Salaries a naplní ju obsahom súboru salaries.xml (ktorý obsahuje iba koreňový element "salaries") - ak databáza Salaries už existovala a obsahovala nejaké dáta, tieto sa týmto zmažú.
 
 _Spracovanie dát zo zdrojových súborov a ich uloženie do databázy_
 
