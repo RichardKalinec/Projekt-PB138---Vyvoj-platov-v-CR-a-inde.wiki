@@ -11,16 +11,16 @@ _Jerguš Fašánek_ - návrh hlavnej stránky
 Projekt je naprogramovaný v Jave s použitím jej technológií pre prácu s XML a natívnej XML databázy BaseX.
 
 **Komponenty**:  
-_Správa zdrojových súborov_
+_Správa zdrojových súborov_  
 
 
-_Vytvorenie databázy alebo premazanie existujúcej_
+_Vytvorenie databázy alebo premazanie existujúcej_  
 Primitívny program, ktorý vytvorí databázu Salaries a naplní ju obsahom súboru salaries.xml (ktorý obsahuje iba koreňový element "salaries") - ak databáza Salaries už existovala a obsahovala nejaké dáta, tieto sa týmto zmažú.
 
-_Spracovanie dát zo zdrojových súborov a ich uloženie do databázy_
+_Spracovanie dát zo zdrojových súborov a ich uloženie do databázy_  
 
 
-_Načítavanie dát z databázy a vykresľovanie obrázkov_
+_Načítavanie dát z databázy a vykresľovanie obrázkov_  
 
 
-_Hlavná stránka_
+_Hlavná stránka_  
