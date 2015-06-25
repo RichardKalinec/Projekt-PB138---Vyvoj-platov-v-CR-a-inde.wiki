@@ -18,7 +18,8 @@ _Vytvorenie databázy alebo premazanie existujúcej_
 Primitívny program, ktorý vytvorí databázu Salaries a naplní ju obsahom súboru salaries.xml (ktorý obsahuje iba koreňový element "salaries") - ak databáza Salaries už existovala a obsahovala nejaké dáta, tieto sa týmto zmažú.
 
 _Spracovanie dát zo zdrojových súborov a ich uloženie do databázy_  
-
+Program, ktorý načítava dáta zo zdrojových súborov z Eurostatu alebo ČSÚ a ukladá ich do databázy Salaries.  
+[Podrobnosti](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/wiki/ProcessingAndStorage)
 
 _Načítavanie dát z databázy a vykresľovanie obrázkov_  
 
