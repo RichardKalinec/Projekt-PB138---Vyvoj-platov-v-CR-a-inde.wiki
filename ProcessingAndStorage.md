@@ -1,6 +1,6 @@
 # Spracovanie dát zo zdrojových súborov a ich uloženie do databázy  
 Spracované dáta sú v databáze Salaries v súbore salaries.xml usporiadané nasledovným spôsobom:  
-<salaries>  
+\<salaries\>  
   <salary zdroj="eurostat/cso" atribút1="hodnota1" atribút2="hodnota2" ... čas="rok/štvrťrok/...">mzda</salary>  
   ...   
 </salaries>
