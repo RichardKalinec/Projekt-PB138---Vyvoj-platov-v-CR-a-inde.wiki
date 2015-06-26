@@ -12,7 +12,7 @@ Projekt je naprogramovaný v Jave s použitím jej technológií pre prácu s XM
 
 **Komponenty**:  
 _Správa zdrojových súborov_  
-Jednoduchá webová administrácia, v ktorej má užívateľ po prihlásení sa možnosť nahrať nové súbory, zmazať existujúce alebo spracovať označené súbory do XML databázy pre ďalšie používanie vo webovej aplikácii.  
+Jednoduchá webová administrácia, v ktorej má užívateľ po prihlásení sa možnosť nahrať nové súbory, zmazať existujúce alebo nechať spracovať označené súbory do vhodnejšej podoby pre ďalšie používanie vo webovej aplikácii.  
 [Podrobnosti](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/wiki/WebAdministration)  
 [DocBook - Jonis](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/blob/master/DocBooky/final-report-Jonis-Marek-410071.xml)
 
