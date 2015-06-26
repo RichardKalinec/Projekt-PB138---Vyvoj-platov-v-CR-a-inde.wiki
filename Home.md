@@ -3,6 +3,7 @@
 **Vývojári**:  
 _Marek Jonis_ - vytvorenie správy zdrojových súborov  
 _Richard Kalinec_ - spracovanie dát zo zdrojových súborov a ich uloženie do databázy  
+[Záverečná správa v DocBook](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/blob/master/DocBooky/Final_report_Richard_Kalinec_409979.xml)  
 _Peter Dúcky_ - načítavanie dát z databázy a vykresľovanie obrázkov  
 _Jerguš Fašánek_ - návrh hlavnej stránky
 
@@ -22,7 +23,6 @@ Primitívny program, ktorý vytvorí databázu Salaries a naplní ju obsahom sú
 _Spracovanie dát zo zdrojových súborov a ich uloženie do databázy_  
 Program, ktorý načítava dáta zo zdrojových súborov z Eurostatu alebo ČSÚ a ukladá ich do databázy Salaries.  
 [Podrobnosti](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/wiki/ProcessingAndStorage)
-[Záverečná správa v DocBook](https://github.com/RichardKalinec/Projekt-PB138---Vyvoj-platov-v-CR-a-inde/blob/master/DocBooky/Final_report_Richard_Kalinec_409979.xml)
 
 _Načítavanie dát z databázy a vykresľovanie obrázkov_  
 Jednoduchy program ktory nacita data z databaze/xml suboru a spracuje ich podla zadanych filtrov na webe. Nasledne dane data vezme a vytvori z nich tabulku/graf.  
