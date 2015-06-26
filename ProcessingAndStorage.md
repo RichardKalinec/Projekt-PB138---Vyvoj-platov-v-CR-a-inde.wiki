@@ -3,7 +3,7 @@ Spracované dáta sú v databáze Salaries v súbore salaries.xml usporiadané n
 \<salaries\>  
   \<salary zdroj="eurostat/cso" atribút1="hodnota1" atribút2="hodnota2" ... čas="rok/štvrťrok/..."\>mzda\</salary\>  
   ...   
-\</salaries\>
+\</salaries\>  
 Spravidla platí, že ak sa záznam pre daný súbor atribútov v databáze už nachádza, nie je do databázy vkladaný nový záznam, ale iba je aktualizovaná hodnota existujúceho.
 
 **Metódy**:  
