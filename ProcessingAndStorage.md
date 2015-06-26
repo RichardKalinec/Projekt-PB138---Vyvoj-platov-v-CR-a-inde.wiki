@@ -20,4 +20,16 @@ Privátna metóda, ktorú metóda main() volá na spracovanie súborov z ČSÚ. 
 Privátna metóda, ktorú metóda processAndStoreCSOSalaries() volá pri spracovaní súborov kategórie "quartoen", ktorá obsahuje štvrťročné dáta o mzdách v ČR - celkové, v podnikateľskej sfére a v nepodnikateľskej sfére - všetko v známom špecifickom rozložení
 
 `private static void processAndStoreCSUcznace(String file, Context context) throws IOException, QueryException`  
-Privátna metóda, ktorú metóda processAndStoreCSOSalaries() volá pri spracovaní súborov kategórie "cznace", ktorá obsahuje 
+Privátna metóda, ktorú metóda processAndStoreCSOSalaries() volá pri spracovaní súborov kategórie "cznace", ktorá obsahuje ročné dáta o mzdách v ČR pre jeden rok pre rôzne povolania klasifikované podľa systému CZ-NACE - všetko v známom špecifickom rozložení
+
+`private static void processAndStoreCSUreggend(String file, Context context) throws IOException, QueryException`  
+Privátna metóda, ktorú metóda processAndStoreCSOSalaries() volá pri spracovaní súborov kategórie "reggend", ktorá obsahuje ročné dáta o mzdách vo všetkých krajoch ČR podľa pohlavia - všetko v známom špecifickom rozložení
+
+`private static void processAndStoreCSUregkzam(String file, Context context) throws IOException, QueryException`  
+Privátna metóda, ktorú metóda processAndStoreCSOSalaries() volá pri spracovaní súborov kategórie "regkzam", ktorá obsahuje ročné dáta o mzdách vo všetkých krajoch ČR pre rôzne povolania klasifikované podľa hlavných tried KZAM - všetko v známom špecifickom rozložení
+
+`private static String filterStringForDigitsAndDots(String input)`  
+Privátna pomocná metóda, ktorá prefiltruje reťazec zadaný parametrom tak, že v ňom nechá iba čislice a bodky - ak sa v ňom žiadne číslice ani bodky nenachádzali, vráti prázdny reťazec.
+
+`private static String filterStringForDigitsAndCommas(String input)`  
+Privátna pomocná metóda, ktorá prefiltruje reťazec zadaný parametrom tak, že v ňom nechá iba čislice a čiarky - ak sa v ňom žiadne číslice ani čiarky nenachádzali, vráti prázdny reťazec.
